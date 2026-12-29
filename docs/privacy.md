@@ -2,7 +2,7 @@
 
 # What Helptoad reads and shares
 
-Helptoad can process messages in the connected channel and its threads even when it doesn't reply. Use `/privacy` in Discord to check the configured channel and AI provider. It also handles commands and setup interactions elsewhere in the server.
+Helptoad can process messages in the connected channel and its threads even when it doesn't reply. Use `/privacy` in Discord to check the configured channel and AI provider. It also handles commands and setup interactions elsewhere in the server. If you mention it in another channel, it says where to ask and doesn't store your message.
 
 Before a project is connected, Helptoad doesn't store any messages. It only responds to commands, buttons and mentions. `/demo` runs on prepared examples at any time. It doesn't use an AI provider, read your server or save what you select.
 

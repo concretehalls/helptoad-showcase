@@ -43,8 +43,8 @@ For a private project, follow the GitHub connection prompts if available. Grant 
 | The welcome message is missing | Run `/help` in any channel. It has the same buttons. |
 | "The application did not respond" | Try again in a few minutes. Discord sometimes turns away the hosting service that Helptoad runs on. If its status in the member list says it can't answer at the moment, it comes back by itself, which can take a few hours. |
 | Setup says you lack access | The Discord server owner needs to configure Helptoad. |
-| The project won't open | Check the link and whether the project is public. For another branch or release, use **Change project** in `/setup`. |
-| The bot stays quiet | Check the project status, channel permissions and daily limits in `/setup`. Ask a specific project question in the selected channel. |
+| The project won't open | Check the link for typos. If the project is private, select **It's private** and follow the steps. For another branch or release, use **Change project** in `/setup`. |
+| The bot stays quiet | Mention it, and it says which channel it answers in. Ask a specific project question there. The server owner can check the project status, channel permissions and daily limits in `/setup`. |
 | You have a screenshot of an error | Paste the relevant lines or attach a sanitized text log. Helptoad currently skips the image itself. |
 
 To remove your project, choose **Disconnect** in `/setup` before removing the bot. This deletes the project's stored conversations and inbox. Revoke any separate GitHub App access in [GitHub settings](https://github.com/settings/installations).

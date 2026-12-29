@@ -16,10 +16,10 @@ Helptoad answers support questions in Discord using your GitHub repository. As p
   <a href="https://github.com/concretehalls/helptoad-showcase/issues/new/choose">Give feedback</a>
 </p>
 
-https://github.com/user-attachments/assets/5bb6fcd2-83ec-4bd3-9317-9b2e8197d26a
+https://github.com/user-attachments/assets/18bfeff9-d443-46bd-9275-abaf74e6d056
 
 <p align="center">
-  <sub>35-second demo with a sample project and simulated messages · <a href="https://github.com/concretehalls/helptoad-showcase/raw/refs/heads/main/docs/helptoad.mp4">Download the HD video with sound (8.6 MB)</a></sub>
+  <sub>41-second demo with a sample project and simulated messages · <a href="https://github.com/concretehalls/helptoad-showcase/raw/refs/heads/main/docs/helptoad.mp4">Download the original video (1080p, 60 fps, 23.6 MB)</a></sub>
 </p>
 
 ## What it looks like

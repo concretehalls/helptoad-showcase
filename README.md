@@ -10,6 +10,7 @@ Helptoad answers support questions in Discord using your GitHub repository. As p
   <a href="https://discord.com/oauth2/authorize?client_id=1586206286972981339&amp;integration_type=0&amp;scope=bot+applications.commands&amp;permissions=274945084416"><img src="docs/images/invite.svg" alt="Add Helptoad to Discord" width="238"></a>
 </p>
 <p align="center">
+  <a href="#try-the-demo">Try the demo</a> ·
   <a href="docs/quickstart.md">Setup guide</a> ·
   <a href="#what-it-looks-like">Screenshots</a> ·
   <a href="docs/privacy.md">Privacy</a> ·
@@ -17,6 +18,21 @@ Helptoad answers support questions in Discord using your GitHub repository. As p
 </p>
 
 https://github.com/user-attachments/assets/e8f1e6fe-b72b-496c-9587-32895eb0b789
+
+## Try the demo
+
+[Add Helptoad](https://discord.com/oauth2/authorize?client_id=1586206286972981339&integration_type=0&scope=bot+applications.commands&permissions=274945084416) to a server you manage and type `/demo`. It works right away, because it uses a made-up Minecraft plugin instead of your project.
+
+1. Pick a question. Helptoad answers it from the plugin's docs.
+2. Select **Reported bugs**. Three players describe the same crash in their own words, one of them in Spanish, and Helptoad turns that into one report.
+3. Open the report the way the plugin's developer would. It has the messages, the error, a possible cause and the code to look at.
+4. Select **Task for Claude or Codex** to get a prompt with all of that in it.
+
+<p align="center">
+  <img src="docs/images/demo.png" alt="The demo in Discord. Three players describe the same crash, one of them in Spanish, and Helptoad shows one report about three people with a button to open it." width="560">
+</p>
+
+Everyone in the server can run `/demo`, and each person sees only their own. The answers in it are prepared, so nothing goes to an AI and nothing is saved.
 
 ## What it looks like
 

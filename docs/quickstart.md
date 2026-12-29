@@ -23,7 +23,7 @@ Type `/demo` in any channel after you add Helptoad, or select **Try demo** on it
 1. [Add Helptoad to Discord](https://discord.com/oauth2/authorize?client_id=1586206286972981339&integration_type=0&scope=bot+applications.commands&permissions=274945084416). Choose your server, review the permissions and select **Authorize**. Helptoad doesn't request Administrator.
 2. Run `/setup` to see which AI provider answers and what it receives. Then select **Get started** there or on the welcome message.
 3. Choose your support channel and paste the link to your project on GitHub. Any link into the project works. Helptoad uses its default branch.
-4. Wait while Helptoad reads the project. That takes about a minute, or a few for a large one, and it shows how far it is. Once it says **Ready**, ask the question it suggests, or another one that your documentation answers.
+4. Wait while Helptoad reads the project. That takes about a minute, or a few for a large one, and it shows how far it is. Once it says **Ready**, ask the question it suggests, or another one that your documentation answers. An answer takes 10 to 30 seconds, and Discord shows that Helptoad is typing.
 5. Check the reply against your docs. Run `/inbox` to see what Helptoad has picked up. A routine question may leave the inbox empty.
 
 If something goes wrong on the way, Helptoad says what it needs. Select **Try again** to go on with what you already entered.
@@ -44,7 +44,7 @@ For a private project, follow the GitHub connection prompts if available. Grant 
 | "The application did not respond" | Try again in a few minutes. Discord sometimes turns away the hosting service that Helptoad runs on. If its status in the member list says it can't answer at the moment, it comes back by itself, which can take a few hours. |
 | Setup says you lack access | The Discord server owner needs to configure Helptoad. |
 | The project won't open | Check the link for typos. If the project is private, select **It's private** and follow the steps. For another branch or release, use **Change project** in `/setup`. |
-| The bot stays quiet | Mention it, and it says which channel it answers in. Ask a specific project question there. The server owner can check the project status, channel permissions and daily limits in `/setup`. |
+| The bot stays quiet | An answer can take half a minute. If none comes, mention Helptoad, and it says which channel it answers in. Ask a specific project question there. The server owner can check the project status, channel permissions and daily limits in `/setup`. |
 | You have a screenshot of an error | Paste the relevant lines or attach a sanitized text log. Helptoad currently skips the image itself. |
 
 To remove your project, choose **Disconnect** in `/setup` before removing the bot. This deletes the project's stored conversations and inbox. Revoke any separate GitHub App access in [GitHub settings](https://github.com/settings/installations).

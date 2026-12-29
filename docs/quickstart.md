@@ -12,16 +12,27 @@ Tell members before turning it on. You can adapt this message for your channel.
 
 > Helptoad uses our project on GitHub to help answer questions here. It can send messages and relevant log excerpts to an AI provider and summarize problems for the server owner. Please leave out personal details, private code and credentials. Start a message with `!ignore` to skip it. Use `/privacy` for details.
 
+## Look around first
+
+Type `/demo` in any channel after you add Helptoad, or select **Try demo** on its welcome message. It shows a support channel, the reports and the owner's inbox of a made-up Minecraft plugin. You can click through it as often as you like. Only you see it, and it doesn't change anything in your server. To leave, dismiss the message.
+
+`/help` explains the features and commands, and what the next step is for you.
+
 ## Connect your project
 
 1. [Add Helptoad to Discord](https://discord.com/oauth2/authorize?client_id=1586206286972981339&integration_type=0&scope=bot+applications.commands&permissions=274945084416). Choose your server, review the permissions and select **Authorize**. Helptoad doesn't request Administrator.
-2. Choose **Set up** in the welcome message or run `/setup`. Select your support channel and paste your repository's GitHub URL. Leave **Branch or release** empty to use the default branch.
-3. Review the AI provider and channel on the setup screen. Once the project says **Ready**, ask a question your documentation answers, such as “Which settings take effect after a reload?”
-4. Check the reply against your docs. Run `/inbox` to see what Helptoad has picked up. A routine question may leave the inbox empty.
+2. Run `/setup` to see which AI provider answers and what it receives. Then select **Get started** there or on the welcome message.
+3. Choose your support channel and paste the link to your project on GitHub. Any link into the project works. Helptoad uses its default branch.
+4. Wait while Helptoad reads the project. That takes about a minute, or a few for a large one, and it shows how far it is. Once it says **Ready**, ask the question it suggests, or another one that your documentation answers.
+5. Check the reply against your docs. Run `/inbox` to see what Helptoad has picked up. A routine question may leave the inbox empty.
+
+If something goes wrong on the way, Helptoad says what it needs. Select **Try again** to go on with what you already entered.
+
+You don't have a project at hand? Any public repository on GitHub works for a test, even this one: `https://github.com/concretehalls/helptoad-showcase`.
 
 ## Make it yours
 
-Run `/setup` to change the channel, choose **Friendly** or **Professional**, set a name and picture, or turn on a weekly message about recurring reports. The server owner controls settings and inbox access.
+Run `/setup` to change the channel, branch or release, choose **Friendly** or **Professional**, set a name and picture, or turn on a weekly message about recurring reports. The server owner controls settings and inbox access.
 
 For a private project, follow the GitHub connection prompts if available. Grant read access only to the selected repository. Answers can reveal project behavior, and relevant excerpts can reach the AI provider. Only connect content you are allowed to share. Never paste a password, API key or GitHub token into chat.
 
@@ -29,9 +40,10 @@ For a private project, follow the GitHub connection prompts if available. Grant 
 
 | What you see | What to check |
 | --- | --- |
-| The welcome message is missing | Run `/setup` in a channel where the bot can respond. |
+| The welcome message is missing | Run `/help` in any channel. It has the same buttons. |
+| "The application did not respond" | Try again in a few minutes. Discord sometimes turns away the hosting service that Helptoad runs on. If its status in the member list says it can't answer at the moment, it comes back by itself, which can take a few hours. |
 | Setup says you lack access | The Discord server owner needs to configure Helptoad. |
-| The project won't open | Check the URL, repository access and selected branch or release. |
+| The project won't open | Check the link and whether the project is public. For another branch or release, use **Change project** in `/setup`. |
 | The bot stays quiet | Check the project status, channel permissions and daily limits in `/setup`. Ask a specific project question in the selected channel. |
 | You have a screenshot of an error | Paste the relevant lines or attach a sanitized text log. Helptoad currently skips the image itself. |
 

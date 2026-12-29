@@ -70,8 +70,10 @@ Ready to investigate? **Task for Claude or Codex** turns the evidence into an ed
 You need to own the Discord server. Each server connects to one GitHub repository and one support channel, including its threads.
 
 1. [Invite Helptoad](https://discord.com/oauth2/authorize?client_id=1586206286972981339&integration_type=0&scope=bot+applications.commands&permissions=274945084416) and select your server. It doesn't ask for Administrator.
-2. Run `/setup` to choose a support channel and enter your GitHub repository URL. Review [what gets shared](docs/privacy.md) and tell members before enabling it.
-3. Once the project says **Ready**, ask a question in that channel. Members can talk normally without tagging the bot or filing a report.
+2. Select **Get started** on the welcome message, or run `/setup`. Choose a support channel and paste the link to your project on GitHub. Review [what gets shared](docs/privacy.md) and tell members before enabling it.
+3. Helptoad reads the project. That takes about a minute, or a few for a large one. Once it says **Ready**, it suggests a first question to ask in that channel. Members can talk normally without tagging the bot or filing a report.
+
+Not sure what to do next? `/help` tells you, whether you own the server or not.
 
 [Read the setup guide](docs/quickstart.md) for permission checks, a first test and troubleshooting.
 
@@ -81,9 +83,10 @@ Helptoad has read-only access to connected projects. It sends relevant messages 
 
 | Command | Who can use it | What it does |
 | --- | --- | --- |
+| `/demo` | Everyone | Try Helptoad with a made-up project |
+| `/help` | Everyone | See what Helptoad does and what to do next |
+| `/setup` | Server owner | Connect a project, check its status and change settings |
 | `/inbox` | Server owner | Review suspected bugs and feature requests |
-| `/setup` | Server owner | Check project status and change settings |
-| `/help` | Everyone | Find the support channel |
 | `/privacy` | Everyone | See what Helptoad stores and sends |
 | `!ignore` | Everyone | Put it first to skip processing that message |
 | `!wipe` | Everyone | Clear your stored conversation history in that server. Inbox reports can remain. |

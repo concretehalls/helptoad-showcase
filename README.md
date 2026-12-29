@@ -18,10 +18,6 @@ Helptoad answers support questions in Discord using your GitHub repository. As p
 
 https://github.com/user-attachments/assets/e8f1e6fe-b72b-496c-9587-32895eb0b789
 
-<p align="center">
-  <sub>41-second demo with a sample project and simulated messages · <a href="https://github.com/concretehalls/helptoad-showcase/raw/refs/heads/main/docs/helptoad.mp4">Download the original video (1080p, 60 fps, 23.6 MB)</a></sub>
-</p>
-
 ## What it looks like
 
 A player switches a Minecraft plugin from YAML to SQLite. Is a reload enough? Helptoad checks the project, explains why the server needs a restart and links the migration guide.

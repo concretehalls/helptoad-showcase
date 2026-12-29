@@ -1,0 +1,20 @@
+name: Suggest a feature
+description: Tell us what would make support easier in your community.
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This suggestion is public.** Leave out personal details, private links, messages and logs.
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: Tell us about a support task you want Helptoad to help with.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could Helptoad help?
+      description: A short example is welcome.

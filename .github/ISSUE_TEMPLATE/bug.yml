@@ -1,0 +1,32 @@
+name: Report a bug
+description: Tell us what went wrong with Helptoad.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report is public.** Omit names, server IDs, private repository links, credentials, chat transcripts, screenshots and raw logs. Describe the problem using an example you can share.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What went wrong?
+      description: What did Helptoad do, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How can we reproduce it?
+      placeholder: List the steps using a fictional project or public information.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen?
+      options:
+        - Setup
+        - Support replies
+        - Owner inbox
+        - Weekly summary
+        - Other

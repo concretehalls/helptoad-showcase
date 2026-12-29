@@ -1,0 +1,15 @@
+name: Request private follow-up
+description: Ask the maintainer for a private contact method without posting the details.
+title: "Private follow-up requested"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This request and your GitHub username are public.** Leave the title unchanged. Don't add any personal details, links, messages or logs. Wait for a reply from the repository owner, @concretehalls.
+  - type: checkboxes
+    id: contact
+    attributes:
+      label: Contact request
+      options:
+        - label: Please provide a private way to contact the maintainer.
+          required: true

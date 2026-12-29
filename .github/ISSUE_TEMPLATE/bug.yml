@@ -25,6 +25,8 @@ body:
     attributes:
       label: Where did it happen?
       options:
+        - Invite and commands
+        - Demo
         - Setup
         - Support replies
         - Owner inbox

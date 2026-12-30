@@ -19,10 +19,10 @@ Before a project is connected, Helptoad doesn't store any messages. `/demo` runs
 | What | Why | How long |
 | --- | --- | --- |
 | Recent messages in the support channel and Helptoad's replies. It removes secrets, email addresses and IP addresses that it recognizes. | To follow the conversation | 30 days after your last message, or until you send `!wipe` |
-| Short notes about your problem, such as your version and error lines | To follow the conversation | The same |
+| Short notes about your problem, such as your version, error lines, the docs that answered it and whether you wrote that it's solved | To follow the conversation | The same |
 | From an attached log: the type of file, the relevant error lines and stack traces | To find the cause | The same |
 | Your Discord ID, only as a keyed hash that differs in every server | To count people, and to find your messages when you send `!wipe` | As long as the entry it belongs to |
-| Reports in the inbox: a summary, evidence and links to the messages | So the server owner can fix the problem | Until the owner disconnects the project |
+| Reports in the inbox: a summary, evidence, links to the messages, and whether each person wrote that it's solved for them | So the server owner can fix the problem or improve the docs | Until the owner disconnects the project |
 | Settings, a copy of the project's files and releases, and where Helptoad posted its welcome message | To answer questions | Until the owner disconnects the project |
 | Technical logs with the IDs of servers, channels and messages, the names of connected projects, times and errors. They contain no message text. | To find faults | Up to 7 days |
 
@@ -31,8 +31,8 @@ Before a project is connected, Helptoad doesn't store any messages. `/demo` runs
 ## Who receives it
 
 - **Discord** carries all messages and replies. Everybody who can open the support channel can read the answers.
-- **The server owner** can open the inbox and get a weekly summary as a direct message. The owner can also copy a report as a task for Claude or Codex, and decides where to paste it.
-- **The AI provider** receives the recent conversation, the notes about the problem, short summaries of similar reports and matching parts of the project. Helptoad uses Google Gemini on the free plan. [Google's terms](https://aistudio.google.com/docs/terms) let Google use all of this, and the answers, to improve its products and develop its AI, and people may read it.
+- **The server owner** can open the inbox, see which questions are still open with a link to the message, and get a weekly summary as a direct message. The owner can also copy a report as a task for Claude or Codex, and decides where to paste it.
+- **The AI provider** receives the recent conversation, up to six messages that others wrote in the same channel in the 15 minutes before, the notes about the problem, short summaries of similar reports and of similar questions from the last 30 days, and matching parts of the project. Helptoad uses Google Gemini on the free plan. [Google's terms](https://aistudio.google.com/docs/terms) let Google use all of this, and the answers, to improve its products and develop its AI, and people may read it.
 - **GitHub** gives Helptoad read-only access to the connected project. It doesn't receive your messages.
 - **Railway** hosts Helptoad and its database in the United States, and [encrypts what it stores](https://docs.railway.com/enterprise/security).
 

@@ -45,7 +45,7 @@ For a private project, follow the GitHub connection prompts if available. Grant 
 | Setup says you lack access | The Discord server owner needs to configure Helptoad. |
 | The project won't open | Check the link for typos. If the project is private, select **It's private** and follow the steps. For another branch or release, use **Change project** in `/setup`. |
 | The bot stays quiet | An answer can take half a minute. If none comes, mention Helptoad, and it says which channel it answers in. Ask a specific project question there. The server owner can check the project status, channel permissions and daily limits in `/setup`. |
-| You have a screenshot of an error | Paste the relevant lines or attach a sanitized text log. Helptoad currently skips the image itself. |
+| You have a screenshot of an error | Paste the relevant lines or attach a sanitized text log. Helptoad opens pictures only if the server owner turned on screenshots in `/setup`. |
 
 To remove your project, choose **Disconnect** in `/setup` before removing the bot. This deletes the project's stored conversations and inbox. If you only remove the bot, it deletes them 30 days later. Revoke any separate GitHub App access in [GitHub settings](https://github.com/settings/installations).
 

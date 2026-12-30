@@ -1,39 +1,64 @@
-[Helptoad](../README.md) / Privacy and data controls
+[Helptoad](../README.md) / Privacy policy
 
-# What Helptoad reads and shares
+# Privacy policy
 
-Helptoad can process messages in the connected channel and its threads even when it doesn't reply. Use `/privacy` in Discord to check the configured channel and AI provider. It also handles commands and setup interactions elsewhere in the server. If you mention it in another channel, it says where to ask and doesn't store your message.
+Last updated December 29, 2026
 
-Before a project is connected, Helptoad doesn't store any messages. It only responds to commands, buttons and mentions. `/demo` runs on prepared examples at any time. It doesn't use an AI provider, read your server or save what you select.
+Helptoad is a free Discord bot, run by [concretehalls](https://github.com/concretehalls). This page says what it reads and stores, who receives it, and how to have it deleted. The [terms of service](terms.md) cover the rest.
 
-## Before you post
+## What it reads
 
-- Start a message with `!ignore` to skip Helptoad's storage and AI processing for that message. Other people can still see it in Discord.
-- Keep passwords, tokens, personal data, confidential code and private logs out of support messages and connected projects. Automatic filtering can miss details.
-- For errors, share the relevant lines from a sanitized text log. Avoid uploading full logs.
+The server owner connects one GitHub project and chooses one support channel. Helptoad reads the messages in that channel and its threads, even when it doesn't reply. `/privacy` in Discord shows which channel that is and which company runs the AI.
 
-## Where the information goes
+Discord also delivers messages from the other channels that Helptoad can see. It ignores them and stores nothing, unless somebody mentions it. Then it says where to ask, and doesn't store that message either.
 
-**Discord** hosts messages and replies. Anyone with access to a conversation can read the answers. The server owner can open a private inbox with summaries, message links, counts and evidence. Optional weekly DMs list recurring reports. A task prepared for Claude or Codex goes to the owner to review and copy.
+Before a project is connected, Helptoad doesn't store any messages. `/demo` runs on prepared examples at any time. It doesn't use an AI provider, read your server or save what you select.
 
-**GitHub** provides read-only access to the connected project. Helptoad indexes project files and releases to look up answers. It cannot push changes or open GitHub issues on your behalf. Connecting a private repository can expose project details in replies.
+## What it stores
 
-**The AI provider** can receive the current message, conversation context, case notes, relevant errors, similar reports and excerpts from project files. The hosted bot uses Google Gemini. On the unpaid tier, Google can use inputs and outputs for product improvement and people may review them.
+| What | Why | How long |
+| --- | --- | --- |
+| Recent messages in the support channel and Helptoad's replies. It removes secrets, email addresses and IP addresses that it recognizes. | To follow the conversation | 30 days after your last message, or until you send `!wipe` |
+| Short notes about your problem, such as your version and error lines | To follow the conversation | The same |
+| From an attached log: the type of file, the relevant error lines and stack traces | To find the cause | The same |
+| Your Discord ID, only as a keyed hash that differs in every server | To count people, and to find your messages when you send `!wipe` | As long as the entry it belongs to |
+| Reports in the inbox: a summary, evidence and links to the messages | So the server owner can fix the problem | Until the owner disconnects the project |
+| Settings, a copy of the project's files and releases, and where Helptoad posted its welcome message | To answer questions | Until the owner disconnects the project |
+| Technical logs with the IDs of servers, channels and messages, the names of connected projects, times and errors. They contain no message text. | To find faults | Up to 7 days |
 
-Use this service for professional or business purposes in communities for adults 18 and older. Don't enable it where minors are likely to use it. Use only [supported regions](https://ai.google.dev/gemini-api/docs/available-regions). Unless paid access is confirmed, exclude the European Economic Area, Switzerland and the UK. See [Google's Gemini API terms](https://ai.google.dev/gemini-api/terms).
+30 days after somebody removes Helptoad from a server, it deletes everything it stored for that server.
 
-## What stays after a conversation
+## Who receives it
 
-The hosted service stores project settings, the repository index, conversation history, case notes and inbox items. It also remembers where it posted its welcome message. For attached logs, it retains the file type, relevant error lines and stack frames. It uses a server-specific hash to count reporters. Links and message content may still identify people.
+- **Discord** carries all messages and replies. Everybody who can open the support channel can read the answers.
+- **The server owner** can open the inbox and get a weekly summary as a direct message. The owner can also copy a report as a task for Claude or Codex, and decides where to paste it.
+- **The AI provider** receives the recent conversation, the notes about the problem, short summaries of similar reports and matching parts of the project. Helptoad uses Google Gemini on the free plan. [Google's terms](https://aistudio.google.com/docs/terms) let Google use all of this, and the answers, to improve its products and develop its AI, and people may read it.
+- **GitHub** gives Helptoad read-only access to the connected project. It doesn't receive your messages.
+- **Railway** hosts Helptoad and its database in the United States, and [encrypts what it stores](https://docs.railway.com/enterprise/security).
 
-- **Conversation history and case notes** are scheduled for removal after 30 days of inactivity. Send `!wipe` by itself in the support channel to clear your own stored conversations in that server sooner.
-- **Inbox items** can outlast a conversation. Reports, message links and reporter counts can remain after `!wipe`. Ask the server owner to review any sensitive report.
-- **Server owners** can use **Disconnect** in `/setup` to remove the connected project, conversations and inbox. Do this before removing the bot. Revoke GitHub access separately in [GitHub settings](https://github.com/settings/installations).
+Helptoad doesn't sell data or show ads. Nobody else receives your data, unless the law requires it.
 
-These controls don't erase Discord messages or copies already processed by other services.
+## What you can do
 
-## Need help with your data?
+- Start a message with `!ignore`, and Helptoad doesn't store it or send it to the AI. Other people can still see it in Discord.
+- Send `!wipe` by itself in the support channel to delete your stored conversations and notes in that server. Reports in the inbox can remain.
+- Keep passwords, tokens, personal data and private code out of support messages. The automatic filter can miss details. For errors, share the relevant lines.
+- To see, correct or delete anything else about you, including a report, [ask for a private contact](https://github.com/concretehalls/helptoad-showcase/issues/new?template=contact.yml). The request and your GitHub username are public, so leave out the details until you get a reply.
 
-[Request a private contact method](https://github.com/concretehalls/helptoad-showcase/issues/new?template=contact.yml) for access, corrections or deletion. The request and your GitHub username will be public. Leave out all details until the maintainer provides a private way to follow up.
+None of this deletes messages in Discord itself, or copies that other services already have.
 
-[Back to Helptoad](../README.md) · [Setup guide](quickstart.md)
+## If you own the server
+
+- Tell members about Helptoad before you connect a project. The [setup guide](quickstart.md#before-you-connect) has a text for that.
+- Connect only what you are allowed to share. Answers can reveal details of a private project.
+- **Disconnect** in `/setup` deletes the project, the conversations and the inbox at once. Access to a private repository ends in your [GitHub settings](https://github.com/settings/installations).
+
+## Age and region
+
+Google sets limits for its AI. Use Helptoad only for professional or business purposes in communities for adults 18 and older. Don't turn it on where minors are likely to use it. Use it only in [supported regions](https://aistudio.google.com/docs/available-regions). The free plan doesn't cover the European Economic Area, Switzerland and the UK, so don't use Helptoad for people there. See [Google's Gemini API terms](https://aistudio.google.com/docs/terms).
+
+## Changes
+
+When this policy changes, so does the date at the top. The [earlier versions](https://github.com/concretehalls/helptoad-showcase/commits/main/docs/privacy.md) stay available.
+
+[Back to Helptoad](../README.md) · [Terms of service](terms.md) · [Setup guide](quickstart.md)

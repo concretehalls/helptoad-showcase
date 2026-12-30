@@ -6,7 +6,7 @@ You need to own the Discord server and have permission to connect the project. H
 
 ## Before you connect
 
-Choose one GitHub repository and one support channel. Helptoad can process messages in that channel and its threads without being mentioned. Start with a public project and a test channel that contains no sensitive information. Read [how Helptoad uses data](privacy.md) for the hosted service's age, location and content restrictions.
+Choose one GitHub repository and one support channel. Helptoad can process messages in that channel and its threads without being mentioned. Start with a public project and a test channel that contains no sensitive information. Read the [privacy policy](privacy.md) for the hosted service's age, location and content restrictions.
 
 Tell members before turning it on. You can adapt this message for your channel.
 
@@ -47,6 +47,6 @@ For a private project, follow the GitHub connection prompts if available. Grant 
 | The bot stays quiet | An answer can take half a minute. If none comes, mention Helptoad, and it says which channel it answers in. Ask a specific project question there. The server owner can check the project status, channel permissions and daily limits in `/setup`. |
 | You have a screenshot of an error | Paste the relevant lines or attach a sanitized text log. Helptoad currently skips the image itself. |
 
-To remove your project, choose **Disconnect** in `/setup` before removing the bot. This deletes the project's stored conversations and inbox. Revoke any separate GitHub App access in [GitHub settings](https://github.com/settings/installations).
+To remove your project, choose **Disconnect** in `/setup` before removing the bot. This deletes the project's stored conversations and inbox. If you only remove the bot, it deletes them 30 days later. Revoke any separate GitHub App access in [GitHub settings](https://github.com/settings/installations).
 
-[Back to Helptoad](../README.md) · [Privacy and data controls](privacy.md)
+[Back to Helptoad](../README.md) · [Privacy policy](privacy.md) · [Terms of service](terms.md)

@@ -79,7 +79,7 @@ Not sure what to do next? `/help` tells you, whether you own the server or not.
 
 ## Privacy and controls
 
-Helptoad has read-only access to connected projects. It sends relevant messages and project excerpts to an AI provider, even when a conversation doesn't lead to a reply. **Keep secrets, personal details and confidential code out of the connected project and channel.** [Check data use, age and region restrictions](docs/privacy.md) before inviting Helptoad.
+Helptoad has read-only access to connected projects. It sends relevant messages and project excerpts to an AI provider, even when a conversation doesn't lead to a reply. **Keep secrets, personal details and confidential code out of the connected project and channel.** The [privacy policy](docs/privacy.md) covers data use, age and region restrictions, and the [terms of service](docs/terms.md) apply when you use Helptoad.
 
 | Command | Who can use it | What it does |
 | --- | --- | --- |
